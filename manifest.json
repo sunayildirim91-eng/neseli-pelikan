@@ -1,0 +1,9 @@
+﻿{
+  "name": "Neşeli Pelikan",
+  "short_name": "Pelikan",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffcc00",
+  "theme_color": "#ff6600",
+  "icons": []
+}
